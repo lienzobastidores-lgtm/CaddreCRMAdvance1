@@ -1,11 +1,11 @@
-# CADDRE CRM - Sistema de Gestión v3.0
+# CADDRE CRM - Sistema de Gestion v3.0
 
-Este repositorio contiene el código fuente completo del CRM para CADDRE Bastidores.
-**Última sincronización forzada: v1.0.3**
+Este repositorio contiene el codigo fuente completo del CRM para CADDRE Bastidores.
+**Ultima sincronizacion forzada: v1.0.3**
 
-## 🚀 Cómo desplegar en Vercel
+## Como desplegar en Vercel
 
-1.  Asegúrate de que este repositorio tenga archivos en la carpeta `/src`.
+1.  Asegurate de que este repositorio tenga archivos en la carpeta `/src`.
 2.  En Vercel, importa este repositorio.
 3.  **Framework Preset:** Vite
 4.  **Root Directory:** `./`
@@ -15,5 +15,5 @@ Este repositorio contiene el código fuente completo del CRM para CADDRE Bastido
 ## Estructura del Proyecto
 
 *   `/src/components`: Componentes de React (Dashboard, Cotizador, etc.)
-*   `/src/services`: Lógica de base de datos local y PDF.
+*   `/src/services`: Logica de base de datos local y PDF.
 *   `/src/types.ts`: Definiciones de datos TypeScript.
